@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\utilities\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:utilities\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\bilet17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:bilet17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\viewmodels\\worker\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\viewmodels\\worker\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\viewmodels\\worker\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\viewmodels\\worker\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\views\\worker\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\views\\worker\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|c:\\users\\classtime\\desktop\\sim1\\bilet17\\areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A0EEA4D-A38C-4D01-A61C-2FC4124A3760}|Bilet17.csproj|solutionrelative:areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:48:30.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Utilities\\Enums\\UserRoles.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enums\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Utilities\\Enums\\UserRoles.cs",
+              "RelativeToolTip": "Utilities\\Enums\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:47:45.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:45:24.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:41:56.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:41:48.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAEwGkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:40:46.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:39:58.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:39:38.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Bilet17",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Bilet17.csproj",
+              "RelativeDocumentMoniker": "Bilet17.csproj",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Bilet17.csproj",
+              "RelativeToolTip": "Bilet17.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T14:38:44.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:29:27.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABIBAAAAAAAAAAAIwCUBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:23:33.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Details.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:21:26.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Models\\Worker.cs",
+              "RelativeToolTip": "Models\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:52:04.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAACiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T13:48:17.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T13:41:34.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:11:33.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:11:22.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WorkerController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAmwJUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:13:06.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T13:48:07.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\sim1\\Bilet17\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T13:40:05.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

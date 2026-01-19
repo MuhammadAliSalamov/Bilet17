@@ -1,0 +1,44 @@
+﻿
+@model Worker
+
+<div class="container-fluid">
+    <h1 class="h3 mb-4 text-gray-800">Worker Details</h1>
+
+    <div class="card shadow mb-4" style="max-width: 600px;">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">@Model.FullName</h6>
+        </div>
+        <div class="card-body">
+            <div class="text-center mb-4">
+                <img src="~/assets/images/@Model.Image" class="img-fluid rounded" style="max-height: 300px;"  />
+            </div>
+
+            <dl class="row">
+                <dt class="col-sm-4">Full Name:</dt>
+                <dd class="col-sm-8">@Model.FullName</dd>
+
+                <dt class="col-sm-4">Age:</dt>
+                <dd class="col-sm-8">@Model.Age</dd>
+
+                <dt class="col-sm-4">Email:</dt>
+                <dd class="col-sm-8">@Model.Email</dd>
+
+                <dt class="col-sm-4">Designation:</dt>
+                <dd class="col-sm-8">
+                    @if (Model.Designation != null)
+                    {
+                        <span class="badge badge-info">@Model.Designation.Name</span>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Not Assigned</span>
+                    }
+                </dd>
+            </dl>
+
+            <hr />
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </div>
+    </div>
+</div>

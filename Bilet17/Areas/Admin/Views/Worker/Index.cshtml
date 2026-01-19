@@ -1,0 +1,73 @@
+﻿@model List<Worker>
+
+<div class="container-fluid">
+
+    <h1 class="h3 mb-2 text-gray-800">Table of Workers</h1>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Workers</h6>
+            <a asp-controller="Worker" asp-action="Create" class="btn btn-info btn-icon-split">
+                <span class="icon text-white-50">
+                    <i class="fa fa-plus"></i>
+                </span>
+                <span class="text">Create Worker</span>
+            </a>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Image</th>
+                            <th>Age</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (Worker worker in Model)
+                        {
+                            <tr>
+                                <td>@worker.FullName</td>
+                                <td>
+                                    <img class="img-profile rounded-circle" src="~/assets/images/@worker.Image" width="100" height="100" style="object-fit:cover;">
+                                </td>
+                                <td>@worker.Age</td>
+                                <td>
+                                    <div class="d-flex justify-content-around">
+                                        <a asp-controller="Worker" asp-action="Details" asp-route-id="@worker.Id"
+                                           class="btn btn-info btn-icon-split btn-sm">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-info-circle"></i>
+                                            </span>
+                                            <span class="text">Info</span>
+                                        </a>
+
+                                        <a asp-controller="Worker" asp-action="Edit" asp-route-id="@worker.Id"
+                                           class="btn btn-warning btn-icon-split btn-sm ml-2">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-pencil-alt"></i>
+                                            </span>
+                                            <span class="text">Edit</span>
+                                        </a>
+
+                                        <form asp-action="Delete" asp-route-id="@worker.Id" method="post" style="display:inline;">
+                                            <button asp-controller="Worker" asp-action="Delete" asp-route-id="@worker.Id"
+                                               class="btn btn-danger btn-icon-split btn-sm ml-2">
+                                                <span class="icon text-white-50">
+                                                    <i class="fas fa-trash"></i>
+                                                </span>
+                                                <span class="text">Delete</span>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

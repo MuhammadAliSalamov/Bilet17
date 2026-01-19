@@ -1,0 +1,49 @@
+﻿@model LoginVM
+
+
+<section id="auth-login" style="background: url('/assets/images/home-bg.jpg') no-repeat center center; background-size: cover; padding: 120px 0;">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-offset-3 col-md-6 col-sm-12">
+                <div class="home-info">
+
+                    <h3 style="color: #f0f0f0;">Welcome Back</h3>
+                    <h1 style="color: #ffffff; margin-bottom: 30px;">Login</h1>
+
+                    <form asp-controller="Account" asp-action="Login" method="post" class="online-form">
+
+                        <div asp-validation-summary="ModelOnly" class="text-danger" style="margin-bottom: 15px;"></div>
+
+                        <div class="form-group">
+                            <input asp-for="UserNameOrEmail" class="form-control" placeholder="Username or Email" required />
+                            <span asp-validation-for="UserNameOrEmail" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-top:15px;">
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Password" required />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 15px; text-align: left;">
+                            <div class="checkbox">
+                                <label style="color: #fff; font-weight: normal;">
+                                    <input asp-for="IsPersisted" style="margin-right: 5px;" /> Remember me
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="form-control section-btn btn btn-primary" style="margin-top: 15px;">Sign In</button>
+
+                        <div style=" text-align: center;">
+                            <p style="color: #fff;">Don't have an account? <a asp-action="Register" style="color: #f9f9f9; text-decoration: underline;">Create one</a></p>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

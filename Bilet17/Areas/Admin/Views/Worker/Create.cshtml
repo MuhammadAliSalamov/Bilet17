@@ -1,0 +1,49 @@
+﻿
+@model CreateWorkerVM
+
+<div class="container-fluid">
+    <h1 class="h3 mb-2 text-gray-800">Create Worker</h1>
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+
+            <form method="post" asp-action="Create" enctype="multipart/form-data">
+
+                <div class="form-group">
+                    <label asp-for="FullName">Full Name</label>
+                    <input asp-for="FullName" class="form-control" placeholder="Enter Full Name">
+                    <span asp-validation-for="FullName" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Age">Age</label>
+                    <input asp-for="Age" type="number" class="form-control" placeholder="Enter Age">
+                    <span asp-validation-for="Age" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Email">Email</label>
+                    <input asp-for="Email" type="email" class="form-control" placeholder="Enter Email">
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="DesignationId">Designation</label>
+                    <select asp-for="DesignationId" class="form-control" asp-items="@(new SelectList(Model.Designations, "Id", "Name"))">
+                        <option selected disabled>Select Designation</option>
+                    </select>
+                    <span asp-validation-for="DesignationId" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="ImageFile">Upload Image</label>
+                    <input asp-for="ImageFile" class="form-control-file">
+                    <span asp-validation-for="ImageFile" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Create</button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
